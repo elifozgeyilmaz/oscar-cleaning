@@ -34,11 +34,11 @@ Stopword nedir?
 
 NOT2:
 
-parameters.py'da yaptıklarını tam anlamadım , mesela diyelim ki bir cümlede    
+diyelim ki bir cümlede    
   çok uzun bir kelime var sadece kelimeyi atarsak cümle anlamsız olmaz mı, tüm   
   cümle mi atılıyor?                                                             
                                                                                  
-⏺ Çok iyi soru. Şu an tüm belge (document) seviyesinde çalışıyoruz, cümle değil. 
+ Şu an tüm belge (document) seviyesinde çalışıyoruz, cümle değil. 
                                                                                 
   Pipeline'ın mantığı şöyle:                                                     
    
