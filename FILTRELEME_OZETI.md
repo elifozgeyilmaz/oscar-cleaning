@@ -2,6 +2,8 @@
 
 **Veri kaynağı:** OSCAR (Open Super-large Crawled Aggregated coRpus) — Common Crawl tabanlı çok dilli web corpus  
 **Amaç:** Türkçe web metinlerinden gürültülü, tekrarlı, uygunsuz ve Türkçe olmayan belgeleri temizlemek
+** kaynak alınan repolar ve makaleler : https://github.com/huggingface/datatrove/tree/main
+
 
 ---
 
